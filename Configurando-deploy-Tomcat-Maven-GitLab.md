@@ -1,5 +1,3 @@
-# Configurando deploy Tomcat Maven/GitLab
-
 Como forma de preservar o usuário e senha do seu servidor TomCat e possibilitar que os devs possam realizar seu trabalho em um servidor local ou em um Docker o melhor e criar variáveis de ambiente. No nosso caso estaremos realizando esta configuração através do Linux Mint. Segue abaixo os passo a passo para criar todo este ambiente de deploy.
 
 **1. Criando as variáveis de ambiente no sistema Linux:**
